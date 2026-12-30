@@ -1,0 +1,1271 @@
+{
+  "products": [
+    {
+      "id": "2",
+      "title": "Eyeshadow Palette with Mirror",
+      "unit": "bộ",
+      "description": "The Eyeshadow Palette with Mirror offers a versatile range of eyeshadow shades for creating stunning eye looks. With a built-in mirror, it's convenient for on-the-go makeup application.",
+      "category": "beauty",
+      "price": 19.99,
+      "discountPercentage": 18.19,
+      "rating": 2.86,
+      "stock": 48,
+      "tags": [
+        "beauty",
+        "eyeshadow"
+      ],
+      "brand": "Glamour Beauty",
+      "weight": 9,
+      "dimensions": {
+        "width": 9.26,
+        "height": 22.47,
+        "depth": 27.67
+      },
+      "warrantyInformation": "1 year warranty",
+      "shippingInformation": "Ships in 2 weeks",
+      "availabilityStatus": "In Stock",
+      "reviews": [
+        {
+          "rating": 5,
+          "comment": "Great product!",
+          "date": "2025-04-30T09:41:02.053Z",
+          "reviewerName": "Savannah Gomez",
+          "reviewerEmail": "savannah.gomez@x.dummyjson.com"
+        },
+        {
+          "rating": 4,
+          "comment": "Awesome product!",
+          "date": "2025-04-30T09:41:02.053Z",
+          "reviewerName": "Christian Perez",
+          "reviewerEmail": "christian.perez@x.dummyjson.com"
+        },
+        {
+          "rating": 1,
+          "comment": "Poor quality!",
+          "date": "2025-04-30T09:41:02.053Z",
+          "reviewerName": "Nicholas Bailey",
+          "reviewerEmail": "nicholas.bailey@x.dummyjson.com"
+        }
+      ],
+      "returnPolicy": "7 days return policy",
+      "minimumOrderQuantity": 20,
+      "meta": {
+        "createdAt": "2024-12-03T11:29:45.706Z",
+        "updatedAt": "2025-08-24T16:52:47.806Z",
+        "barcode": "9170275171413",
+        "qrCode": "https://cdn.dummyjson.com/public/qr-code.png"
+      },
+      "images": "https://cdn.dummyjson.com/product-images/beauty/eyeshadow-palette-with-mirror/1.webp",
+      "thumbnail": "https://cdn.dummyjson.com/product-images/beauty/eyeshadow-palette-with-mirror/thumbnail.webp"
+    },
+    {
+      "id": "3",
+      "title": "Powder Canister",
+      "unit": "hộp",
+      "description": "The Powder Canister is a finely milled setting powder designed to set makeup and control shine. With a lightweight and translucent formula, it provides a smooth and matte finish.",
+      "category": "beauty",
+      "price": 14.99,
+      "discountPercentage": 9.84,
+      "rating": 4.64,
+      "stock": 90,
+      "tags": [
+        "beauty",
+        "face powder"
+      ],
+      "brand": "Velvet Touch",
+      "weight": 8,
+      "dimensions": {
+        "width": 29.27,
+        "height": 27.93,
+        "depth": 20.59
+      },
+      "warrantyInformation": "3 months warranty",
+      "shippingInformation": "Ships in 1-2 business days",
+      "availabilityStatus": "In Stock",
+      "reviews": [
+        {
+          "rating": 4,
+          "comment": "Would buy again!",
+          "date": "2025-04-30T09:41:02.053Z",
+          "reviewerName": "Alexander Jones",
+          "reviewerEmail": "alexander.jones@x.dummyjson.com"
+        },
+        {
+          "rating": 5,
+          "comment": "Highly impressed!",
+          "date": "2025-04-30T09:41:02.053Z",
+          "reviewerName": "Elijah Cruz",
+          "reviewerEmail": "elijah.cruz@x.dummyjson.com"
+        },
+        {
+          "rating": 1,
+          "comment": "Very dissatisfied!",
+          "date": "2025-04-30T09:41:02.053Z",
+          "reviewerName": "Avery Perez",
+          "reviewerEmail": "avery.perez@x.dummyjson.com"
+        }
+      ],
+      "returnPolicy": "No return policy",
+      "minimumOrderQuantity": 22,
+      "meta": {
+        "createdAt": "2025-01-08T18:30:12.844Z",
+        "updatedAt": "2025-11-26T14:49:26.980Z",
+        "barcode": "8418883906837",
+        "qrCode": "https://cdn.dummyjson.com/public/qr-code.png"
+      },
+      "images": [
+        "https://cdn.dummyjson.com/product-images/beauty/powder-canister/1.webp"
+      ],
+      "thumbnail": "https://cdn.dummyjson.com/product-images/beauty/powder-canister/thumbnail.webp"
+    },
+    {
+      "id": "14",
+      "title": "Knoll Saarinen Executive Conference Chair",
+      "unit": "cái",
+      "description": "The Knoll Saarinen Executive Conference Chair is a modern and ergonomic chair, perfect for your office or conference room with its timeless design.",
+      "category": "furniture",
+      "price": 500.99,
+      "discountPercentage": 2.01,
+      "rating": 4.88,
+      "stock": 26,
+      "tags": [
+        "furniture",
+        "office chairs"
+      ],
+      "brand": "Knoll",
+      "weight": 10,
+      "dimensions": {
+        "width": 13.81,
+        "height": 7.5,
+        "depth": 5.62
+      },
+      "warrantyInformation": "2 year warranty",
+      "shippingInformation": "Ships overnight",
+      "availabilityStatus": "In Stock",
+      "reviews": [
+        {
+          "rating": 2,
+          "comment": "Waste of money!",
+          "date": "2025-04-30T09:41:02.053Z",
+          "reviewerName": "Ella Cook",
+          "reviewerEmail": "ella.cook@x.dummyjson.com"
+        },
+        {
+          "rating": 2,
+          "comment": "Very dissatisfied!",
+          "date": "2025-04-30T09:41:02.053Z",
+          "reviewerName": "Clara Berry",
+          "reviewerEmail": "clara.berry@x.dummyjson.com"
+        },
+        {
+          "rating": 5,
+          "comment": "Would buy again!",
+          "date": "2025-04-30T09:41:02.053Z",
+          "reviewerName": "Elena Long",
+          "reviewerEmail": "elena.long@x.dummyjson.com"
+        }
+      ],
+      "returnPolicy": "60 days return policy",
+      "minimumOrderQuantity": 5,
+      "meta": {
+        "createdAt": "2025-07-05T18:32:17.642Z",
+        "updatedAt": "2025-09-13T11:11:13.923Z",
+        "barcode": "8919386859966",
+        "qrCode": "https://cdn.dummyjson.com/public/qr-code.png"
+      },
+      "images": "https://cdn.dummyjson.com/product-images/furniture/knoll-saarinen-executive-conference-chair/1.webp",
+      "thumbnail": "https://cdn.dummyjson.com/product-images/furniture/knoll-saarinen-executive-conference-chair/thumbnail.webp"
+    },
+    {
+      "id": "16",
+      "title": "Apple",
+      "unit": "kg",
+      "description": "Fresh and crisp apples, perfect for snacking or incorporating into various recipes.",
+      "category": "groceries",
+      "price": 2,
+      "discountPercentage": 12.62,
+      "rating": 4.19,
+      "stock": 13,
+      "tags": [
+        "fruits"
+      ],
+      "weight": 9,
+      "dimensions": {
+        "width": 13.66,
+        "height": 11.01,
+        "depth": 9.73
+      },
+      "warrantyInformation": "3 year warranty",
+      "shippingInformation": "Ships in 2 weeks",
+      "availabilityStatus": "In Stock",
+      "reviews": [
+        {
+          "rating": 5,
+          "comment": "Very satisfied!",
+          "date": "2025-04-30T09:41:02.053Z",
+          "reviewerName": "Sophia Brown",
+          "reviewerEmail": "sophia.brown@x.dummyjson.com"
+        },
+        {
+          "rating": 1,
+          "comment": "Very dissatisfied!",
+          "date": "2025-04-30T09:41:02.053Z",
+          "reviewerName": "Scarlett Bowman",
+          "reviewerEmail": "scarlett.bowman@x.dummyjson.com"
+        },
+        {
+          "rating": 3,
+          "comment": "Very unhappy with my purchase!",
+          "date": "2025-04-30T09:41:02.053Z",
+          "reviewerName": "William Gonzalez",
+          "reviewerEmail": "william.gonzalez@x.dummyjson.com"
+        }
+      ],
+      "returnPolicy": "90 days return policy",
+      "minimumOrderQuantity": 7,
+      "meta": {
+        "createdAt": "2026-03-03T03:28:19.029Z",
+        "updatedAt": "2026-04-21T05:42:48.171Z",
+        "barcode": "7962803553314",
+        "qrCode": "https://cdn.dummyjson.com/public/qr-code.png"
+      },
+      "images": "https://cdn.dummyjson.com/product-images/groceries/apple/1.webp",
+      "thumbnail": "https://cdn.dummyjson.com/product-images/groceries/apple/thumbnail.webp"
+    },
+    {
+      "id": "17",
+      "title": "Beef Steak",
+      "unit": "kg",
+      "description": "High-quality beef steak, great for grilling or cooking to your preferred level of doneness.",
+      "category": "groceries",
+      "price": 12.99,
+      "discountPercentage": 9.61,
+      "rating": 4.47,
+      "stock": 88,
+      "tags": [
+        "meat"
+      ],
+      "weight": 10,
+      "dimensions": {
+        "width": 18.9,
+        "height": 5.77,
+        "depth": 18.57
+      },
+      "warrantyInformation": "3 year warranty",
+      "shippingInformation": "Ships overnight",
+      "availabilityStatus": "In Stock",
+      "reviews": [
+        {
+          "rating": 3,
+          "comment": "Would not recommend!",
+          "date": "2025-04-30T09:41:02.053Z",
+          "reviewerName": "Eleanor Tyler",
+          "reviewerEmail": "eleanor.tyler@x.dummyjson.com"
+        },
+        {
+          "rating": 4,
+          "comment": "Fast shipping!",
+          "date": "2025-04-30T09:41:02.053Z",
+          "reviewerName": "Alexander Jones",
+          "reviewerEmail": "alexander.jones@x.dummyjson.com"
+        },
+        {
+          "rating": 5,
+          "comment": "Great value for money!",
+          "date": "2025-04-30T09:41:02.053Z",
+          "reviewerName": "Natalie Harris",
+          "reviewerEmail": "natalie.harris@x.dummyjson.com"
+        }
+      ],
+      "returnPolicy": "60 days return policy",
+      "minimumOrderQuantity": 43,
+      "meta": {
+        "createdAt": "2024-10-02T14:03:32.118Z",
+        "updatedAt": "2025-10-24T16:51:22.869Z",
+        "barcode": "5640063409695",
+        "qrCode": "https://cdn.dummyjson.com/public/qr-code.png"
+      },
+      "images": [
+        "https://cdn.dummyjson.com/product-images/groceries/beef-steak/1.webp"
+      ],
+      "thumbnail": "https://cdn.dummyjson.com/product-images/groceries/beef-steak/thumbnail.webp"
+    },
+    {
+      "id": "18",
+      "title": "Cat Food",
+      "unit": "gói",
+      "description": "Nutritious cat food formulated to meet the dietary needs of your feline friend.",
+      "category": "groceries",
+      "price": 8.98,
+      "discountPercentage": 9.58,
+      "rating": 3.13,
+      "stock": 48,
+      "tags": [
+        "pet supplies",
+        "cat food"
+      ],
+      "weight": 10,
+      "dimensions": {
+        "width": 18.08,
+        "height": 9.26,
+        "depth": 21.86
+      },
+      "warrantyInformation": "1 year warranty",
+      "shippingInformation": "Ships overnight",
+      "availabilityStatus": "In Stock",
+      "reviews": [
+        {
+          "rating": 3,
+          "comment": "Would not recommend!",
+          "date": "2025-04-30T09:41:02.053Z",
+          "reviewerName": "Noah Lewis",
+          "reviewerEmail": "noah.lewis@x.dummyjson.com"
+        },
+        {
+          "rating": 3,
+          "comment": "Very unhappy with my purchase!",
+          "date": "2025-04-30T09:41:02.053Z",
+          "reviewerName": "Ruby Andrews",
+          "reviewerEmail": "ruby.andrews@x.dummyjson.com"
+        },
+        {
+          "rating": 2,
+          "comment": "Very disappointed!",
+          "date": "2025-04-30T09:41:02.053Z",
+          "reviewerName": "Ethan Thompson",
+          "reviewerEmail": "ethan.thompson@x.dummyjson.com"
+        }
+      ],
+      "returnPolicy": "No return policy",
+      "minimumOrderQuantity": 18,
+      "meta": {
+        "createdAt": "2025-02-18T18:35:51.211Z",
+        "updatedAt": "2026-08-16T13:50:03.194Z",
+        "barcode": "1483991328610",
+        "qrCode": "https://cdn.dummyjson.com/public/qr-code.png"
+      },
+      "images": "https://cdn.dummyjson.com/product-images/groceries/cat-food/1.webp",
+      "thumbnail": "https://cdn.dummyjson.com/product-images/groceries/cat-food/thumbnail.webp"
+    },
+    {
+      "id": "19",
+      "title": "Chicken Meat",
+      "unit": "kg",
+      "description": "Fresh and tender chicken meat, suitable for various culinary preparations.",
+      "category": "groceries",
+      "price": 9.99,
+      "discountPercentage": 13.7,
+      "rating": 3.19,
+      "stock": 99,
+      "tags": [
+        "meat"
+      ],
+      "weight": 1,
+      "dimensions": {
+        "width": 11.03,
+        "height": 22.11,
+        "depth": 16.01
+      },
+      "warrantyInformation": "1 year warranty",
+      "shippingInformation": "Ships in 1 month",
+      "availabilityStatus": "In Stock",
+      "reviews": [
+        {
+          "rating": 5,
+          "comment": "Great product!",
+          "date": "2025-04-30T09:41:02.053Z",
+          "reviewerName": "Mateo Bennett",
+          "reviewerEmail": "mateo.bennett@x.dummyjson.com"
+        },
+        {
+          "rating": 4,
+          "comment": "Highly recommended!",
+          "date": "2025-04-30T09:41:02.053Z",
+          "reviewerName": "Jackson Evans",
+          "reviewerEmail": "jackson.evans@x.dummyjson.com"
+        },
+        {
+          "rating": 3,
+          "comment": "Not worth the price!",
+          "date": "2025-04-30T09:41:02.053Z",
+          "reviewerName": "Sadie Morales",
+          "reviewerEmail": "sadie.morales@x.dummyjson.com"
+        }
+      ],
+      "returnPolicy": "7 days return policy",
+      "minimumOrderQuantity": 22,
+      "meta": {
+        "createdAt": "2026-02-15T02:18:37.851Z",
+        "updatedAt": "2026-03-15T17:47:08.150Z",
+        "barcode": "8829514594521",
+        "qrCode": "https://cdn.dummyjson.com/public/qr-code.png"
+      },
+      "images": [
+        "https://cdn.dummyjson.com/product-images/groceries/chicken-meat/1.webp",
+        "https://cdn.dummyjson.com/product-images/groceries/chicken-meat/2.webp"
+      ],
+      "thumbnail": "https://cdn.dummyjson.com/product-images/groceries/chicken-meat/thumbnail.webp"
+    },
+    {
+      "id": "20",
+      "title": "Cooking Oil",
+      "unit": "chai",
+      "description": "Versatile cooking oil suitable for frying, sautéing, and various culinary applications.",
+      "category": "groceries",
+      "price": 4.99,
+      "discountPercentage": 9.33,
+      "rating": 4.8,
+      "stock": 15,
+      "tags": [
+        "cooking essentials"
+      ],
+      "weight": 5,
+      "dimensions": {
+        "width": 19.95,
+        "height": 27.54,
+        "depth": 24.86
+      },
+      "warrantyInformation": "Lifetime warranty",
+      "shippingInformation": "Ships in 1-2 business days",
+      "availabilityStatus": "In Stock",
+      "reviews": [
+        {
+          "rating": 5,
+          "comment": "Very happy with my purchase!",
+          "date": "2025-04-30T09:41:02.053Z",
+          "reviewerName": "Victoria McDonald",
+          "reviewerEmail": "victoria.mcdonald@x.dummyjson.com"
+        },
+        {
+          "rating": 2,
+          "comment": "Would not recommend!",
+          "date": "2025-04-30T09:41:02.053Z",
+          "reviewerName": "Hazel Evans",
+          "reviewerEmail": "hazel.evans@x.dummyjson.com"
+        },
+        {
+          "rating": 5,
+          "comment": "Would buy again!",
+          "date": "2025-04-30T09:41:02.053Z",
+          "reviewerName": "Zoe Bennett",
+          "reviewerEmail": "zoe.bennett@x.dummyjson.com"
+        }
+      ],
+      "returnPolicy": "30 days return policy",
+      "minimumOrderQuantity": 46,
+      "meta": {
+        "createdAt": "2025-09-25T15:34:34.194Z",
+        "updatedAt": "2025-12-10T00:52:49.501Z",
+        "barcode": "4874727824518",
+        "qrCode": "https://cdn.dummyjson.com/public/qr-code.png"
+      },
+      "images": [
+        "https://cdn.dummyjson.com/product-images/groceries/cooking-oil/1.webp"
+      ],
+      "thumbnail": "https://cdn.dummyjson.com/product-images/groceries/cooking-oil/thumbnail.webp"
+    },
+    {
+      "id": "21",
+      "title": "Cucumber",
+      "unit": "kg",
+      "description": "Crisp and hydrating cucumbers, ideal for salads, snacks, or as a refreshing side.",
+      "category": "groceries",
+      "price": 1.49,
+      "discountPercentage": 0.16,
+      "rating": 4.07,
+      "stock": 86,
+      "tags": [
+        "vegetables"
+      ],
+      "weight": 4,
+      "dimensions": {
+        "width": 12.8,
+        "height": 28.38,
+        "depth": 21.34
+      },
+      "warrantyInformation": "2 year warranty",
+      "shippingInformation": "Ships in 1-2 business days",
+      "availabilityStatus": "In Stock",
+      "reviews": [
+        {
+          "rating": 4,
+          "comment": "Great product!",
+          "date": "2025-04-30T09:41:02.053Z",
+          "reviewerName": "Lincoln Kelly",
+          "reviewerEmail": "lincoln.kelly@x.dummyjson.com"
+        },
+        {
+          "rating": 4,
+          "comment": "Great value for money!",
+          "date": "2025-04-30T09:41:02.053Z",
+          "reviewerName": "Savannah Gomez",
+          "reviewerEmail": "savannah.gomez@x.dummyjson.com"
+        },
+        {
+          "rating": 2,
+          "comment": "Poor quality!",
+          "date": "2025-04-30T09:41:02.053Z",
+          "reviewerName": "James Davis",
+          "reviewerEmail": "james.davis@x.dummyjson.com"
+        }
+      ],
+      "returnPolicy": "7 days return policy",
+      "minimumOrderQuantity": 2,
+      "meta": {
+        "createdAt": "2025-01-12T11:53:56.805Z",
+        "updatedAt": "2025-03-07T00:03:35.835Z",
+        "barcode": "5300066378225",
+        "qrCode": "https://cdn.dummyjson.com/public/qr-code.png"
+      },
+      "images": [
+        "https://cdn.dummyjson.com/product-images/groceries/cucumber/1.webp"
+      ],
+      "thumbnail": "https://cdn.dummyjson.com/product-images/groceries/cucumber/thumbnail.webp"
+    },
+    {
+      "id": "22",
+      "title": "Dog Food",
+      "unit": "gói",
+      "description": "Specially formulated dog food designed to provide essential nutrients for your canine companion.",
+      "category": "groceries",
+      "price": 10.99,
+      "discountPercentage": 10.27,
+      "rating": 4.55,
+      "stock": 71,
+      "tags": [
+        "pet supplies",
+        "dog food"
+      ],
+      "weight": 10,
+      "dimensions": {
+        "width": 16.93,
+        "height": 27.15,
+        "depth": 9.29
+      },
+      "warrantyInformation": "No warranty",
+      "shippingInformation": "Ships in 1-2 business days",
+      "availabilityStatus": "In Stock",
+      "reviews": [
+        {
+          "rating": 5,
+          "comment": "Excellent quality!",
+          "date": "2025-04-30T09:41:02.053Z",
+          "reviewerName": "Nicholas Edwards",
+          "reviewerEmail": "nicholas.edwards@x.dummyjson.com"
+        },
+        {
+          "rating": 5,
+          "comment": "Awesome product!",
+          "date": "2025-04-30T09:41:02.053Z",
+          "reviewerName": "Zachary Lee",
+          "reviewerEmail": "zachary.lee@x.dummyjson.com"
+        },
+        {
+          "rating": 4,
+          "comment": "Great product!",
+          "date": "2025-04-30T09:41:02.053Z",
+          "reviewerName": "Nova Cooper",
+          "reviewerEmail": "nova.cooper@x.dummyjson.com"
+        }
+      ],
+      "returnPolicy": "60 days return policy",
+      "minimumOrderQuantity": 43,
+      "meta": {
+        "createdAt": "2025-07-10T03:33:14.471Z",
+        "updatedAt": "2026-05-15T13:09:53.695Z",
+        "barcode": "5906686116469",
+        "qrCode": "https://cdn.dummyjson.com/public/qr-code.png"
+      },
+      "images": [
+        "https://cdn.dummyjson.com/product-images/groceries/dog-food/1.webp"
+      ],
+      "thumbnail": "https://cdn.dummyjson.com/product-images/groceries/dog-food/thumbnail.webp"
+    },
+    {
+      "id": "23",
+      "title": "Eggs",
+      "unit": "vỉ",
+      "description": "Fresh eggs, a versatile ingredient for baking, cooking, or breakfast.",
+      "category": "groceries",
+      "price": 2.99,
+      "discountPercentage": 11.05,
+      "rating": 2.53,
+      "stock": 9,
+      "tags": [
+        "dairy"
+      ],
+      "weight": 2,
+      "dimensions": {
+        "width": 11.42,
+        "height": 7.44,
+        "depth": 16.95
+      },
+      "warrantyInformation": "1 week warranty",
+      "shippingInformation": "Ships in 1 week",
+      "availabilityStatus": "In Stock",
+      "reviews": [
+        {
+          "rating": 3,
+          "comment": "Disappointing product!",
+          "date": "2025-04-30T09:41:02.053Z",
+          "reviewerName": "Penelope King",
+          "reviewerEmail": "penelope.king@x.dummyjson.com"
+        },
+        {
+          "rating": 3,
+          "comment": "Poor quality!",
+          "date": "2025-04-30T09:41:02.053Z",
+          "reviewerName": "Eleanor Tyler",
+          "reviewerEmail": "eleanor.tyler@x.dummyjson.com"
+        },
+        {
+          "rating": 4,
+          "comment": "Very pleased!",
+          "date": "2025-04-30T09:41:02.053Z",
+          "reviewerName": "Benjamin Foster",
+          "reviewerEmail": "benjamin.foster@x.dummyjson.com"
+        }
+      ],
+      "returnPolicy": "No return policy",
+      "minimumOrderQuantity": 32,
+      "meta": {
+        "createdAt": "2026-02-06T14:03:24.867Z",
+        "updatedAt": "2026-08-20T05:44:35.354Z",
+        "barcode": "3478638588469",
+        "qrCode": "https://cdn.dummyjson.com/public/qr-code.png"
+      },
+      "images": [
+        "https://cdn.dummyjson.com/product-images/groceries/eggs/1.webp"
+      ],
+      "thumbnail": "https://cdn.dummyjson.com/product-images/groceries/eggs/thumbnail.webp"
+    },
+    {
+      "id": "24",
+      "title": "Fish Steak",
+      "unit": "kg",
+      "description": "Quality fish steak, suitable for grilling, baking, or pan-searing.",
+      "category": "groceries",
+      "price": 14.99,
+      "discountPercentage": 4.23,
+      "rating": 3.78,
+      "stock": 74,
+      "tags": [
+        "seafood"
+      ],
+      "weight": 6,
+      "dimensions": {
+        "width": 14.95,
+        "height": 26.31,
+        "depth": 11.27
+      },
+      "warrantyInformation": "1 month warranty",
+      "shippingInformation": "Ships in 3-5 business days",
+      "availabilityStatus": "In Stock",
+      "reviews": [
+        {
+          "rating": 2,
+          "comment": "Would not buy again!",
+          "date": "2025-04-30T09:41:02.053Z",
+          "reviewerName": "Caleb Perkins",
+          "reviewerEmail": "caleb.perkins@x.dummyjson.com"
+        },
+        {
+          "rating": 5,
+          "comment": "Excellent quality!",
+          "date": "2025-04-30T09:41:02.053Z",
+          "reviewerName": "Isabella Jackson",
+          "reviewerEmail": "isabella.jackson@x.dummyjson.com"
+        },
+        {
+          "rating": 4,
+          "comment": "Great value for money!",
+          "date": "2025-04-30T09:41:02.053Z",
+          "reviewerName": "Nathan Dixon",
+          "reviewerEmail": "nathan.dixon@x.dummyjson.com"
+        }
+      ],
+      "returnPolicy": "60 days return policy",
+      "minimumOrderQuantity": 50,
+      "meta": {
+        "createdAt": "2025-05-24T22:00:13.090Z",
+        "updatedAt": "2025-12-05T01:25:43.902Z",
+        "barcode": "9595036192098",
+        "qrCode": "https://cdn.dummyjson.com/public/qr-code.png"
+      },
+      "images": [
+        "https://cdn.dummyjson.com/product-images/groceries/fish-steak/1.webp"
+      ],
+      "thumbnail": "https://cdn.dummyjson.com/product-images/groceries/fish-steak/thumbnail.webp"
+    },
+    {
+      "id": "25",
+      "title": "Green Bell Pepper",
+      "unit": "kg",
+      "description": "Fresh and vibrant green bell pepper, perfect for adding color and flavor to your dishes.",
+      "category": "groceries",
+      "price": 1.29,
+      "discountPercentage": 0.16,
+      "rating": 3.25,
+      "stock": 33,
+      "tags": [
+        "vegetables"
+      ],
+      "weight": 2,
+      "dimensions": {
+        "width": 15.33,
+        "height": 26.65,
+        "depth": 14.44
+      },
+      "warrantyInformation": "1 month warranty",
+      "shippingInformation": "Ships in 1 week",
+      "availabilityStatus": "In Stock",
+      "reviews": [
+        {
+          "rating": 4,
+          "comment": "Highly recommended!",
+          "date": "2025-04-30T09:41:02.053Z",
+          "reviewerName": "Avery Carter",
+          "reviewerEmail": "avery.carter@x.dummyjson.com"
+        },
+        {
+          "rating": 3,
+          "comment": "Would not recommend!",
+          "date": "2025-04-30T09:41:02.053Z",
+          "reviewerName": "Henry Hill",
+          "reviewerEmail": "henry.hill@x.dummyjson.com"
+        },
+        {
+          "rating": 5,
+          "comment": "Excellent quality!",
+          "date": "2025-04-30T09:41:02.053Z",
+          "reviewerName": "Addison Wright",
+          "reviewerEmail": "addison.wright@x.dummyjson.com"
+        }
+      ],
+      "returnPolicy": "30 days return policy",
+      "minimumOrderQuantity": 12,
+      "meta": {
+        "createdAt": "2024-12-16T06:21:20.741Z",
+        "updatedAt": "2025-03-26T10:22:41.216Z",
+        "barcode": "2365227493323",
+        "qrCode": "https://cdn.dummyjson.com/public/qr-code.png"
+      },
+      "images": [
+        "https://cdn.dummyjson.com/product-images/groceries/green-bell-pepper/1.webp"
+      ],
+      "thumbnail": "https://cdn.dummyjson.com/product-images/groceries/green-bell-pepper/thumbnail.webp"
+    },
+    {
+      "id": "26",
+      "title": "Green Chili Pepper",
+      "unit": "kg",
+      "description": "Spicy green chili pepper, ideal for adding heat to your favorite recipes.",
+      "category": "groceries",
+      "price": 0.99,
+      "discountPercentage": 1,
+      "rating": 3.66,
+      "stock": 3,
+      "tags": [
+        "vegetables"
+      ],
+      "weight": 7,
+      "dimensions": {
+        "width": 15.38,
+        "height": 18.12,
+        "depth": 19.92
+      },
+      "warrantyInformation": "2 year warranty",
+      "shippingInformation": "Ships in 1 week",
+      "availabilityStatus": "Low Stock",
+      "reviews": [
+        {
+          "rating": 4,
+          "comment": "Great product!",
+          "date": "2025-04-30T09:41:02.053Z",
+          "reviewerName": "Luna Russell",
+          "reviewerEmail": "luna.russell@x.dummyjson.com"
+        },
+        {
+          "rating": 1,
+          "comment": "Waste of money!",
+          "date": "2025-04-30T09:41:02.053Z",
+          "reviewerName": "Noah Lewis",
+          "reviewerEmail": "noah.lewis@x.dummyjson.com"
+        },
+        {
+          "rating": 3,
+          "comment": "Very disappointed!",
+          "date": "2025-04-30T09:41:02.053Z",
+          "reviewerName": "Clara Berry",
+          "reviewerEmail": "clara.berry@x.dummyjson.com"
+        }
+      ],
+      "returnPolicy": "30 days return policy",
+      "minimumOrderQuantity": 39,
+      "meta": {
+        "createdAt": "2025-08-13T07:35:11.030Z",
+        "updatedAt": "2026-07-07T04:30:44.059Z",
+        "barcode": "9335000538563",
+        "qrCode": "https://cdn.dummyjson.com/public/qr-code.png"
+      },
+      "images": [
+        "https://cdn.dummyjson.com/product-images/groceries/green-chili-pepper/1.webp"
+      ],
+      "thumbnail": "https://cdn.dummyjson.com/product-images/groceries/green-chili-pepper/thumbnail.webp"
+    },
+    {
+      "id": "27",
+      "title": "Honey Jar",
+      "unit": "lọ",
+      "description": "Pure and natural honey in a convenient jar, perfect for sweetening beverages or drizzling over food.",
+      "category": "groceries",
+      "price": 6.99,
+      "discountPercentage": 14.4,
+      "rating": 3.97,
+      "stock": 49,
+      "tags": [
+        "condiments"
+      ],
+      "weight": 2,
+      "dimensions": {
+        "width": 9.28,
+        "height": 21.72,
+        "depth": 17.74
+      },
+      "warrantyInformation": "1 month warranty",
+      "shippingInformation": "Ships in 1-2 business days",
+      "availabilityStatus": "In Stock",
+      "reviews": [
+        {
+          "rating": 1,
+          "comment": "Very disappointed!",
+          "date": "2025-04-30T09:41:02.053Z",
+          "reviewerName": "Autumn Gomez",
+          "reviewerEmail": "autumn.gomez@x.dummyjson.com"
+        },
+        {
+          "rating": 4,
+          "comment": "Highly impressed!",
+          "date": "2025-04-30T09:41:02.053Z",
+          "reviewerName": "Benjamin Wilson",
+          "reviewerEmail": "benjamin.wilson@x.dummyjson.com"
+        },
+        {
+          "rating": 2,
+          "comment": "Very disappointed!",
+          "date": "2025-04-30T09:41:02.053Z",
+          "reviewerName": "Nicholas Edwards",
+          "reviewerEmail": "nicholas.edwards@x.dummyjson.com"
+        }
+      ],
+      "returnPolicy": "90 days return policy",
+      "minimumOrderQuantity": 47,
+      "meta": {
+        "createdAt": "2024-09-24T17:38:48.991Z",
+        "updatedAt": "2025-01-10T02:20:32.078Z",
+        "barcode": "6354306346329",
+        "qrCode": "https://cdn.dummyjson.com/public/qr-code.png"
+      },
+      "images": [
+        "https://cdn.dummyjson.com/product-images/groceries/honey-jar/1.webp"
+      ],
+      "thumbnail": "https://cdn.dummyjson.com/product-images/groceries/honey-jar/thumbnail.webp"
+    },
+    {
+      "id": "29",
+      "title": "Juice",
+      "unit": "chai",
+      "description": "Refreshing fruit juice, packed with vitamins and great for staying hydrated.",
+      "category": "groceries",
+      "price": 3.99,
+      "discountPercentage": 12.06,
+      "rating": 3.94,
+      "stock": 50,
+      "tags": [
+        "beverages"
+      ],
+      "weight": 1,
+      "dimensions": {
+        "width": 18.56,
+        "height": 21.46,
+        "depth": 28.02
+      },
+      "warrantyInformation": "6 months warranty",
+      "shippingInformation": "Ships in 1 week",
+      "availabilityStatus": "In Stock",
+      "reviews": [
+        {
+          "rating": 5,
+          "comment": "Excellent quality!",
+          "date": "2025-04-30T09:41:02.053Z",
+          "reviewerName": "Nolan Gonzalez",
+          "reviewerEmail": "nolan.gonzalez@x.dummyjson.com"
+        },
+        {
+          "rating": 4,
+          "comment": "Would buy again!",
+          "date": "2025-04-30T09:41:02.053Z",
+          "reviewerName": "Bella Grant",
+          "reviewerEmail": "bella.grant@x.dummyjson.com"
+        },
+        {
+          "rating": 5,
+          "comment": "Awesome product!",
+          "date": "2025-04-30T09:41:02.053Z",
+          "reviewerName": "Aria Flores",
+          "reviewerEmail": "aria.flores@x.dummyjson.com"
+        }
+      ],
+      "returnPolicy": "No return policy",
+      "minimumOrderQuantity": 25,
+      "meta": {
+        "createdAt": "2026-04-01T05:44:29.516Z",
+        "updatedAt": "2026-07-04T11:56:17.202Z",
+        "barcode": "6936112580956",
+        "qrCode": "https://cdn.dummyjson.com/public/qr-code.png"
+      },
+      "images": [
+        "https://cdn.dummyjson.com/product-images/groceries/juice/1.webp"
+      ],
+      "thumbnail": "https://cdn.dummyjson.com/product-images/groceries/juice/thumbnail.webp"
+    },
+    {
+      "id": "30",
+      "title": "Kiwi",
+      "unit": "kg",
+      "description": "Nutrient-rich kiwi, perfect for snacking or adding a tropical twist to your dishes.",
+      "category": "groceries",
+      "price": 3,
+      "discountPercentage": 15.22,
+      "rating": 4.93,
+      "stock": 109,
+      "tags": [
+        "fruits"
+      ],
+      "weight": 5,
+      "dimensions": {
+        "width": 19.4,
+        "height": 18.67,
+        "depth": 17.13
+      },
+      "warrantyInformation": "6 months warranty",
+      "shippingInformation": "Ships overnight",
+      "availabilityStatus": "In Stock",
+      "reviews": [
+        {
+          "rating": 4,
+          "comment": "Highly recommended!",
+          "date": "2025-04-30T09:41:02.053Z",
+          "reviewerName": "Emily Brown",
+          "reviewerEmail": "emily.brown@x.dummyjson.com"
+        },
+        {
+          "rating": 2,
+          "comment": "Would not buy again!",
+          "date": "2025-04-30T09:41:02.053Z",
+          "reviewerName": "Jackson Morales",
+          "reviewerEmail": "jackson.morales@x.dummyjson.com"
+        },
+        {
+          "rating": 4,
+          "comment": "Fast shipping!",
+          "date": "2025-04-30T09:41:02.053Z",
+          "reviewerName": "Nora Russell",
+          "reviewerEmail": "nora.russell@x.dummyjson.com"
+        }
+      ],
+      "returnPolicy": "7 days return policy",
+      "minimumOrderQuantity": 30,
+      "meta": {
+        "createdAt": "2025-08-27T05:46:53.584Z",
+        "updatedAt": "2026-07-21T17:09:19.864Z",
+        "barcode": "2530169917252",
+        "qrCode": "https://cdn.dummyjson.com/public/qr-code.png"
+      },
+      "images": "https://cdn.dummyjson.com/product-images/groceries/kiwi/1.webp",
+      "thumbnail": "https://cdn.dummyjson.com/product-images/groceries/kiwi/thumbnail.webp"
+    },
+    {
+      "id": "31",
+      "title": "iphone18pro",
+      "unit": "cái",
+      "stock": 5,
+      "price": 1299,
+      "images": "data:image/webp;base64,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"
+    }
+  ],
+  "users": [
+    {
+      "name": "Tester",
+      "email": "test123@gmail.com",
+      "password": "test123",
+      "address": "Thành phố Khánh Hòa",
+      "id": "2"
+    },
+    {
+      "name": "Công ty TechWorld",
+      "email": "contact@techworld.vn",
+      "password": "techworld234",
+      "address": "Thành phố Hồ Chí Minh",
+      "id": "1"
+    },
+    {
+      "id": "3",
+      "name": "Phụ kiện Minh Phát",
+      "email": "sales@minhphat.vn",
+      "password": "minhphat002",
+      "address": "Đà Nẵng"
+    },
+    {
+      "name": "Amazon",
+      "email": "amazon@gmail.com",
+      "password": "amazon123",
+      "address": "CA SanFrasico Bay Area",
+      "id": "MDvTZdBaYEQ"
+    }
+  ],
+  "orders": [
+    {
+      "id": "1",
+      "name": "Công ty TNHH Minh Phát",
+      "date": "28/11/2026",
+      "employee": "Huy Nguyễn",
+      "status": "Đã nhập kho",
+      "items": [
+        {
+          "productId": "4",
+          "productName": "Red Lipstick",
+          "quantity": 246934,
+          "unitPrice": 11.99
+        }
+      ],
+      "total": 2960738.66
+    },
+    {
+      "id": "2",
+      "name": "Amazon",
+      "date": "15/12/2026",
+      "employee": "Thinh Pham",
+      "status": "Đã nhập kho",
+      "items": [
+        {
+          "productId": "16",
+          "productName": "Apple",
+          "quantity": 5,
+          "unitPrice": 2
+        },
+        {
+          "productId": "18",
+          "productName": "Cat Food",
+          "quantity": 2,
+          "unitPrice": 8.98
+        }
+      ],
+      "total": 27.96
+    },
+    {
+      "id": "3",
+      "name": "Facebook",
+      "date": "14/12/2026",
+      "employee": "Hello",
+      "status": "Đã nhập kho",
+      "items": [
+        {
+          "productId": "3",
+          "productName": "Powder Canister",
+          "quantity": 2,
+          "unitPrice": 14.99
+        },
+        {
+          "productId": "20",
+          "productName": "Cooking Oil",
+          "quantity": 5,
+          "unitPrice": 4.99
+        }
+      ],
+      "total": 54.93000000000001
+    },
+    {
+      "id": "4",
+      "name": "RockStar",
+      "date": "16/12/2026",
+      "employee": "Helen Lê",
+      "status": "Đã nhập kho",
+      "items": [
+        {
+          "productId": "2",
+          "productName": "Eyeshadow Palette with Mirror",
+          "quantity": 5,
+          "unitPrice": 19.99
+        },
+        {
+          "productId": "5",
+          "productName": "Red Nail Polish",
+          "quantity": 2,
+          "unitPrice": 8.99
+        }
+      ],
+      "total": 117.92999999999999
+    },
+    {
+      "id": "5",
+      "supplierId": "3",
+      "name": "Phụ kiện Minh Phát",
+      "date": "16/12/2026",
+      "employee": "Nicki",
+      "notes": "",
+      "status": "Đã nhập kho",
+      "items": [
+        {
+          "productId": "zVD2wiEsbM8",
+          "productSku": "",
+          "productName": "ps5 pro",
+          "quantity": 5,
+          "unitPrice": 1923
+        }
+      ],
+      "total": 9615
+    },
+    {
+      "id": "6",
+      "supplierId": "2",
+      "name": "Tester",
+      "date": "16/12/2026",
+      "employee": "Hayley Lê",
+      "notes": "",
+      "status": "Đã nhập kho",
+      "items": [
+        {
+          "productId": "KoWTCYs6SRk",
+          "productSku": "",
+          "productName": "iphone18pro",
+          "quantity": 5,
+          "unitPrice": 1299
+        }
+      ],
+      "total": 6495
+    },
+    {
+      "id": "7",
+      "supplierId": "3",
+      "name": "Phụ kiện Minh Phát",
+      "date": "16/12/2026",
+      "employee": "Anna",
+      "notes": "",
+      "status": "Đã nhập kho",
+      "items": [
+        {
+          "productId": "27",
+          "productSku": "GRO-BRD-HON-027",
+          "productName": "Honey Jar",
+          "quantity": 15,
+          "unitPrice": 6.99
+        }
+      ],
+      "total": 104.85000000000001
+    },
+    {
+      "id": "8",
+      "supplierId": "2",
+      "name": "Tester",
+      "date": "15/12/2026",
+      "employee": "Hello Name",
+      "notes": "",
+      "status": "Đã nhập kho",
+      "items": [
+        {
+          "productId": "19",
+          "productSku": "GRO-BRD-CHI-019",
+          "productName": "Chicken Meat",
+          "quantity": 2,
+          "unitPrice": 9.99
+        }
+      ],
+      "total": 19.98
+    },
+    {
+      "id": "9",
+      "supplierId": "3",
+      "name": "Phụ kiện Minh Phát",
+      "date": "16/12/2026",
+      "employee": "Mikey Nguyễn",
+      "notes": "",
+      "status": "Đã nhập kho",
+      "items": [
+        {
+          "productId": "21",
+          "productSku": "GRO-BRD-CUC-021",
+          "productName": "Cucumber",
+          "quantity": 2,
+          "unitPrice": 1.49
+        }
+      ],
+      "total": 2.98
+    },
+    {
+      "id": "10",
+      "supplierId": "1",
+      "name": "Công ty TechWorld",
+      "date": "21/12/2026",
+      "employee": "Huy Lee",
+      "notes": "",
+      "status": "Đã nhập kho",
+      "items": [
+        {
+          "productId": "30",
+          "productSku": "GRO-BRD-KIW-030",
+          "productName": "Kiwi",
+          "quantity": 10,
+          "unitPrice": 3
+        }
+      ],
+      "total": 30
+    },
+    {
+      "id": "11",
+      "supplierId": "1",
+      "name": "Công ty TechWorld",
+      "date": "09/12/2026",
+      "employee": "Tester MM",
+      "notes": "",
+      "status": "Đã nhập kho",
+      "items": [
+        {
+          "productId": "17",
+          "productSku": "17",
+          "productName": "Beef Steak",
+          "quantity": 2,
+          "unitPrice": 12.99
+        }
+      ],
+      "total": 25.98
+    },
+    {
+      "id": "fBnY2fePaV4",
+      "supplierId": "1",
+      "name": "Công ty TechWorld",
+      "date": "29/12/2026",
+      "employee": "Michael Le",
+      "notes": "",
+      "status": "Đã xác nhận",
+      "items": [
+        {
+          "productId": "2",
+          "productSku": "2",
+          "productName": "Eyeshadow Palette with Mirror",
+          "quantity": 3,
+          "unitPrice": 12.99
+        },
+        {
+          "productId": "2",
+          "productSku": "2",
+          "productName": "Eyeshadow Palette with Mirror",
+          "quantity": 2,
+          "unitPrice": 11.99
+        }
+      ],
+      "total": 62.95
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
